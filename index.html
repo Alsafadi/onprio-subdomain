@@ -118,7 +118,7 @@
     <!-- Logo -->
     <div class="logo-container">
         <svg class="logo" id="logoSvg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-            <img src="Logo_icon_v1.00_white.svg" width="200px" height="200px" alt="onprio logo"/>
+            <img src="Logo_icon_v1.00.svg" width="200px" height="200px" alt="onprio logo"/>
         </svg>
     </div>
 
@@ -132,7 +132,7 @@
     // -------- Theme handling --------
     const toggle = document.getElementById('themeToggle');
     const body = document.body;
-    const logoSvg = document.getElementById('logoSvg');
+    // const logoSvg = document.getElementById('logoSvg');
     const messageText = document.getElementById('messageText');
 
     function applyTheme(dark) {
@@ -144,9 +144,6 @@
             document.documentElement.style.setProperty('--toggle-bg-light', '#000'); // checked state
             document.documentElement.style.setProperty('--icon-color-light', '#fff'); // icon color when checked
             toggle.checked = false;
-            logoSvg.innerHTML = `
-                <img src="Logo_icon_v1.00_white.svg" width="200px" height="200px" alt="onprio logo"/>
-            `;
             messageText.style.color = '#fff';
         } else {
             body.style.setProperty('--bg-color', '#fff');
@@ -156,9 +153,6 @@
             document.documentElement.style.setProperty('--toggle-bg-light', '#fff');
             document.documentElement.style.setProperty('--icon-color-light', '#000');
             toggle.checked = true;
-            logoSvg.innerHTML = `
-                <img src="Logo_icon_v1.00.svg" width="200px" height="200px" alt="onprio logo white"/>
-            `;
             messageText.style.color = '#000';
         }
     }
