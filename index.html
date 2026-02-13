@@ -119,9 +119,6 @@
     <div class="logo-container">
         <svg class="logo" id="logoSvg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
             <img src="Logo_icon_v1.00_white.svg" width="200px" height="200px" alt="onprio logo"/>
-            <circle cx="100" cy="100" r="80" fill="#ffffff"/>
-            <circle cx="100" cy="100" r="40" fill="#ffffff"/>
-            <path d="M100,60 L120,100 L100,140 L80,100 Z" fill="#000000"/>
         </svg>
     </div>
 
@@ -149,9 +146,6 @@
             toggle.checked = false;
             logoSvg.innerHTML = `
                 <img src="Logo_icon_v1.00_white.svg" width="200px" height="200px" alt="onprio logo"/>
-                <circle cx="100" cy="100" r="80" fill="#ffffff"/>
-                <circle cx="100" cy="100" r="40" fill="#ffffff"/>
-                <path d="M100,60 L120,100 L100,140 L80,100 Z" fill="#000000"/>
             `;
             messageText.style.color = '#fff';
         } else {
@@ -163,10 +157,7 @@
             document.documentElement.style.setProperty('--icon-color-light', '#000');
             toggle.checked = true;
             logoSvg.innerHTML = `
-                <img src="Logo_icon_v1.00.svg" width="200px" height="200px" alt="onprio logo"/>
-                <circle cx="100" cy="100" r="80" fill="#00c6ff"/>
-                <circle cx="100" cy="100" r="40" fill="#0072ff"/>
-                <path d="M100,60 L120,100 L100,140 L80,100 Z" fill="white"/>
+                <img src="Logo_icon_v1.00.svg" width="200px" height="200px" alt="onprio logo white"/>
             `;
             messageText.style.color = '#000';
         }
