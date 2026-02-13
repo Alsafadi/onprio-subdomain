@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="133mm"
+   height="133mm"
+   viewBox="0 0 133 133"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="Logo_icon_v1.00.svg"
+   inkscape:export-filename="Logo_icon_v1.00.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.1420735"
+     inkscape:cx="780.15994"
+     inkscape:cy="626.92987"
+     inkscape:window-width="5160"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g10" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g10">
+      <g
+         id="g222"
+         transform="matrix(0.36398273,0,0,0.36398273,-14.943173,-807.45182)"
+         style="fill:#7137c8;fill-opacity:1;stroke:none">
+        <path
+           id="path219"
+           style="font-size:252.393px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic, Normal';display:inline;fill:#7137c8;fill-opacity:1;stroke:none;stroke-width:3.40131"
+           d="m 209.09031,2227.6161 c -25.9368,1.9008 -50.9331,9.6656 -73.6782,22.9015 -26.55942,15.3054 -47.567951,36.5375 -63.023438,63.6972 -15.305413,27.1596 -22.958984,56.6477 -22.958984,88.459 0,47.7169 16.884533,88.3803 50.646482,121.9922 30.0555,29.9219 66.17468,46.5257 108.35938,49.8106 v -32.2696 c -32.14023,-3.0651 -60.08262,-16.3416 -83.82813,-39.8261 -23.72808,-23.7282 -37.091716,-52.0913 -40.089842,-85.0957 h 92.644532 v 36.4453 h 31.90625 v -208.8633 z m -31.9282,40.1964 v 117.2012 H 84.814453 c 2.155854,-19.6787 7.993378,-37.8766 17.511717,-54.5918 12.30437,-21.6076 29.41059,-38.7884 51.31836,-51.543 7.68264,-4.4728 15.52167,-8.1617 23.51758,-11.0664 z"
+           sodipodi:nodetypes="cccssccccccccccccssc" />
+        <path
+           id="path220"
+           style="font-size:252.393px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic, Normal';display:inline;fill:#7137c8;fill-opacity:1;stroke:none;stroke-width:3.40131"
+           d="m 239.07702,2228.0381 v 32.594 c 19.09607,2.1536 37.35841,8.2343 54.79021,18.2458 22.20788,12.7546 39.38957,29.7862 51.54389,51.0938 12.30434,21.1575 18.45702,44.8656 18.45702,71.1249 0,26.4094 -6.15268,50.4174 -18.45702,72.0251 -12.15432,21.6076 -29.18601,38.6419 -51.09378,51.0963 -7.68782,4.4006 -15.6209,8.0225 -23.79548,10.8681 v -120.8508 h -32.25202 v 144.9178 l -0.0508,15.3918 c 42.09574,-3.1223 79.07533,-19.8225 109.22131,-50.1031 33.76197,-33.762 50.64116,-74.878 50.64116,-123.3452 0,-48.9173 -16.87919,-90.1071 -50.64116,-123.569 -29.76484,-29.5003 -65.88618,-45.9969 -108.36336,-49.4895 z"
+           sodipodi:nodetypes="ccscsccccccccssc" />
+        <path
+           style="font-size:252.393px;font-family:'Century Gothic';-inkscape-font-specification:'Century Gothic, Normal';display:inline;fill:#7137c8;fill-opacity:1;stroke:none;stroke-width:2.30483"
+           d="m 254.25287,2315.2358 q 10.8039,0 18.4566,7.6527 7.6526,7.6527 7.6526,18.4565 0,10.5788 -7.6526,18.2315 -7.6527,7.6527 -18.4566,7.6527 -10.5787,0 -18.2314,-7.6527 -7.6527,-7.6527 -7.6527,-18.2315 0,-10.8038 7.6527,-18.4565 7.6527,-7.6527 18.2314,-7.6527 z"
+           id="path222" />
+      </g>
+    </g>
+  </g>
+</svg>
